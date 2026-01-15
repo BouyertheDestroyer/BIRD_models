@@ -7,13 +7,19 @@ Submitted models must be compliant with Roblox community guidelines, the experie
 Certain disruptive features require documentation in a model's title or description. This includes models that:
 
 - Shutdown or restart the server by kicking all players.
-- Bans players according to a list or prevent inserting certain models by trait.
+- Prevent inserting certain models by trait.
   - Describing the model as "anti-abuse" or providing admin commands is acceptable.
 
 The following features are always disallowed, even if described:
 
 - Teleports to different experiences without prompting the user for permission.
 - Invokes 3rd-party purchase prompts.
+
+## Fairness
+
+Be fair to all players. Don't target certain players more than others. This includes banning, sending rude messages or otherwise ruining their experience.
+
+For example, it's fine to give certain players chat commands. But, it's seen as unfair to let them kick or punish players.
 
 ## Lag
 
