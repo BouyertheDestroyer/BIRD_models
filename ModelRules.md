@@ -8,7 +8,6 @@ Certain disruptive features require documentation in a model's title or descript
 
 - Shutdown or restart the server by kicking all players.
 - Prevent inserting certain models by trait.
-  - Describing the model as "anti-abuse" or providing admin commands is acceptable.
 
 The following features are always disallowed, even if described:
 
