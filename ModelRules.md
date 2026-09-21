@@ -43,6 +43,10 @@ Script executors are not allowed because code submitted cannot be rated.
 
 Obfuscated or minified code is difficult to review. This includes methods which prevent reviewing models using Roblox Studio. 
 
+### Code size
+
+A model's total script source must stay under **500 KB**. Larger codebases are blocked automatically because they can't be reviewed.
+
 ## Spam
 
 Do not submit spam. This includes:
