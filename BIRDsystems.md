@@ -2,6 +2,10 @@
 
 This explains the systems in BIRD that mods can use.
 
+## BIRD Link pairing
+
+To connect a tool or AI agent (Claude Code, Codex, Cursor and others) to your BIRD account, follow the BIRD Link pairing instructions at https://bird.games/link. The agent can then search the model catalog and build worlds in BIRD with you.
+
 ## Bird Interaction
 
 Whenever a Bird grabs or releases a prop that has a BindableEvent named "GrabUpdate", the BindableEvent will be fired. See the script inside the balloon for how a grab triggers popping the balloon. The arguments passed to the event are 1) the Player grabbing the object (use `Player.Character` to get the bird Model) and 2) a bool whether the object is being grabbed (true) or released (false).
